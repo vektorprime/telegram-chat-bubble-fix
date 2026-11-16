@@ -1,3 +1,5 @@
+I had this idea and found the necessary sections to modify by decompiling in Ghidra + using cheat engine's memory tool. I validated patching it works manually. Then I gave the path to an LLM to generate a script that can patch the area for you.
+
 **Instructions:**
 
 Run the python script and it will
